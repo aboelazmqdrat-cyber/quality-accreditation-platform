@@ -1,0 +1,1 @@
+"""Quality & Accreditation Platform Backend."""
